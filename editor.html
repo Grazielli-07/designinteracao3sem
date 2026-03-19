@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Editor de Cartões</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Interface Web</h1>
+</header>
+
+<nav>
+  <a href="index.html">Conhecendo a Interface Web</a>
+  <a href="editor.html">Primeiro Trabalho</a>
+  <a href="#">Segundo Trabalho</a>
+  <a href="#">Terceiro Trabalho</a>
+</nav>
+
+<main>
+    <h2>Primeiro trabalho do 3º Semestre - Editor de Cartões.</h2>
+
+    <div class="container">
+        <form id="formCartao">
+            <label for="texto">Texto:</label>
+            <input type="text" id="texto" placeholder="Digite sua mensagem" maxlength="50">
+
+            <label>Cor do texto</label>
+            <input type="color" id="corTexto">
+
+            <label>Cor de fundo:</label>
+            <input type="color" id="corFundo">
+
+            <label>Tamanho da fonte:</label>
+            <input type="range" id="tamanho" min="10" max="50">
+            
+            <label>Imagem:</label>
+            <input type="file" id="imagem">
+        </form>
+
+        <div id="cartao">
+            <p id="textoCartao">Insira seu texto</p>
+            <img id="imgCartao" src=" " alt="Imagem do Cartão" style="max-width:100%">
+        </div>
+    </div>
+</main>
+
+<footer>
+  <p>💻 Desenvolvido por Grazielli Scholante</p>
+  <p>ADS - 3º semestre | Interface Web</p>
+  <p>© 2026</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
